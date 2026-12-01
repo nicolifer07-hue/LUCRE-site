@@ -1,17 +1,35 @@
 # Lucre
 
-> Assessoria de marketing digital e vendas para empresas, com serviços de mídia paga, CRM, processo comercial, criação de páginas e criativos.
+> A Lucre presta assessoria de marketing digital e vendas para empresas. Suas soluções abrangem posicionamento de marca, gestão de mídia paga, criação de sites e landing pages, produção de criativos, CRM e estruturação comercial.
 
-Use o domínio oficial da Lucre para consultar os serviços, os materiais sobre vendas e os canais de atendimento.
+O site oficial é https://www.lucre.business/. As páginas abaixo apresentam o escopo dos serviços, guias práticos e os canais de atendimento da Lucre. A página sobre Botucatu é voltada a empresas que atendem ou querem alcançar clientes na cidade.
 
-## Serviços e atendimento
+## Empresa e atendimento
 
-- [Lucre](https://www.lucre.business/): apresentação da empresa.
-- [Assessoria de marketing digital](https://www.lucre.business/solucoes/assessoria-de-marketing-digital): visão geral dos serviços de marketing digital.
-- [Agência de marketing para empresas de Botucatu](https://www.lucre.business/agencia-de-marketing-botucatu): informações para empresas de Botucatu que buscam assessoria de marketing.
-- [Atendimento](https://www.lucre.business/atendimento): canais oficiais de contato.
+- [Lucre — site oficial](https://www.lucre.business/): apresentação da marca, dos serviços e dos materiais sobre marketing e vendas.
+- [Sobre a Lucre](https://www.lucre.business/sobre): proposta da empresa, abordagem de crescimento empresarial e liderança.
+- [Agência e assessoria de marketing para empresas de Botucatu](https://www.lucre.business/agencia-de-marketing-botucatu): estratégia digital, posicionamento e organização comercial para empresas que atuam no mercado local.
+- [Atendimento](https://www.lucre.business/atendimento): canais oficiais para conversar sobre diagnóstico, escopo ou orçamento.
+- [Perguntas frequentes](https://www.lucre.business/atendimento#faq): respostas publicadas pela Lucre sobre a assessoria e o atendimento.
+- [WhatsApp da Lucre](https://wa.me/5514991452454): atendimento comercial pelo número +55 14 99145-2454.
+- [Instagram da Lucre](https://www.instagram.com/lucre.com.br/): perfil oficial da marca.
 
-## Guias
+## Soluções
 
-- [Como aumentar as vendas da minha empresa](https://www.lucre.business/como-aumentar-as-vendas-da-minha-empresa): guia sobre diagnóstico e melhoria do processo comercial.
-- [Como escolher uma agência de marketing](https://www.lucre.business/como-escolher-agencia-de-marketing): critérios para avaliar escopo e custo-benefício.
+- [Todas as soluções](https://www.lucre.business/solucoes): visão geral das frentes de marketing, tecnologia e vendas.
+- [Assessoria de marketing digital](https://www.lucre.business/solucoes/assessoria-de-marketing-digital): estratégia e execução para alinhar aquisição de clientes ao processo comercial.
+- [Gestão de mídia paga](https://www.lucre.business/solucoes/midia-paga): planejamento e acompanhamento de campanhas de anúncios para gerar demanda.
+- [CRM e automação de relacionamento](https://www.lucre.business/solucoes/crm): organização de contatos e oportunidades, acompanhamento de retornos e reativação de clientes.
+- [Consultoria de vendas B2B](https://www.lucre.business/solucoes/consultoria-de-vendas): estruturação das etapas comerciais, da qualificação ao acompanhamento de propostas.
+- [Sites e landing pages](https://www.lucre.business/solucoes/paginas): criação de páginas para apresentar ofertas e converter visitas em contatos.
+- [Criativos para anúncios](https://www.lucre.business/solucoes/criativos): criação e teste de peças para campanhas e redes sociais.
+
+## Guias de vendas e contratação
+
+- [Como aumentar as vendas da minha empresa](https://www.lucre.business/como-aumentar-as-vendas-da-minha-empresa): como identificar gargalos no funil, calcular conversão, organizar propostas e montar um plano de 90 dias.
+- [Como escolher uma agência de marketing com bom custo-benefício](https://www.lucre.business/como-escolher-agencia-de-marketing): como comparar escopo, mensalidade, verba de anúncios, custos de ferramentas, acesso às contas e custo por oportunidade qualificada.
+
+## Optional
+
+- [Sitemap](https://www.lucre.business/sitemap.xml): endereços oficiais das páginas prioritárias.
+- [Política de Privacidade](https://www.lucre.business/politica-de-privacidade): informações sobre o tratamento de dados e os canais de contato relacionados à privacidade.
