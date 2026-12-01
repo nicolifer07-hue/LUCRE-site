@@ -5,13 +5,9 @@ import { fileURLToPath } from 'node:url';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const outputName = '_vercel_site';
 const output = join(root, outputName);
-const hostname = process.env.VERCEL_PROJECT_PRODUCTION_URL || process.env.VERCEL_URL;
-if (!hostname) {
-  throw new Error('Set VERCEL_PROJECT_PRODUCTION_URL or VERCEL_URL to the deployment hostname.');
-}
-
+const canonicalOrigin = 'https://www.lucre.business';
 const githubPagesUrl = 'https://nicolifer07-hue.github.io/LUCRE-site';
-const excluded = new Set(['scripts', 'vercel.json', 'node_modules', outputName]);
+const excluded = new Set(['scripts', 'docs', 'vercel.json', 'node_modules', outputName]);
 const textExtensions = new Set(['.html', '.css', '.js', '.json', '.txt', '.xml', '.svg']);
 
 async function buildDirectory(source, destination) {
@@ -26,7 +22,7 @@ async function buildDirectory(source, destination) {
     } else if (entry.isFile() && textExtensions.has(extname(entry.name))) {
       const content = await readFile(input, 'utf8');
       await writeFile(target, content
-        .replaceAll(githubPagesUrl, `https://${hostname}`)
+        .replaceAll(githubPagesUrl, canonicalOrigin)
         .replaceAll('/LUCRE-site/', '/'));
     } else if (entry.isFile()) {
       await copyFile(input, target);
