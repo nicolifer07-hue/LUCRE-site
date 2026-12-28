@@ -22,6 +22,9 @@ async function buildDirectory(source, destination) {
     } else if (entry.isFile() && textExtensions.has(extname(entry.name))) {
       const content = await readFile(input, 'utf8');
       await writeFile(target, content
+        // Banner da Black Friday retirado do ar (2026-12-28). Para voltar, apague estas linhas e restaure lucre/black-friday.css.
+        .replace(/<div class="lucre-black-friday" id="lucre-black-friday">\s*<div class="lucre-black-friday__copy">[\s\S]*?<\/div>\s*<\/div>/g, '')
+        .replace(/<script type="module" src="[^"]*\/lucre\/black-friday\.js"><\/script>/g, '')
         .replaceAll(githubPagesUrl, canonicalOrigin)
         .replaceAll('/LUCRE-site/', '/'));
     } else if (entry.isFile()) {
