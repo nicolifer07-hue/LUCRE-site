@@ -55,3 +55,38 @@ function initLucreCarousel() {
 
 initLucreCarousel();
 document.addEventListener('astro:page-load', initLucreCarousel);
+
+function initLucreDecks() {
+  document.querySelectorAll('[data-lucre-deck]').forEach((deck) => {
+    if (deck.dataset.ready) return;
+    deck.dataset.ready = 'true';
+    const track = deck.querySelector('.lucre-deck__track');
+    const prev = deck.querySelector('[data-deck-prev]');
+    const next = deck.querySelector('[data-deck-next]');
+    const count = deck.querySelector('[data-deck-count]');
+    const total = track.children.length;
+    const index = () => Math.round(track.scrollLeft / track.clientWidth);
+    let visible = false;
+    const update = () => {
+      const i = index();
+      count.textContent = (i + 1) + ' / ' + total;
+      prev.disabled = i === 0;
+      next.disabled = i === total - 1;
+      [...track.children].forEach((slide, position) => {
+        const video = slide.querySelector('video');
+        if (!video) return;
+        if (visible && position === i && !matchMedia('(prefers-reduced-motion: reduce)').matches) video.play().catch(() => {});
+        else video.pause();
+      });
+    };
+    const go = (step) => track.scrollTo({ left: (index() + step) * track.clientWidth, behavior: 'smooth' });
+    prev.addEventListener('click', () => go(-1));
+    next.addEventListener('click', () => go(1));
+    track.addEventListener('scroll', () => requestAnimationFrame(update), { passive: true });
+    new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; update(); }, { threshold: 0.4 }).observe(deck);
+    update();
+  });
+}
+
+initLucreDecks();
+document.addEventListener('astro:page-load', initLucreDecks);
